@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Oakland tree canopy and summer surface temperature</title>
+<style>
+body {font: 17px/1.55 system-ui, sans-serif; color: #203538; margin: 2rem auto;
+max-width: 58rem; padding: 0 1.25rem}
+h1 {line-height: 1.12} img, iframe {width: 100%; border: 0}
+iframe {height: 36rem} li {margin-bottom: .45rem}
+</style>
+<main>
+<h1>Oakland tree canopy and summer surface temperature</h1>
+<p>ESPM 157 · June through August 2021</p>
+<h2>Findings</h2><ul><li>Analyzed 116 of 118 census tracts that intersect Oakland.</li><li>The warmest analyzed tract was 06001408600 (44.0 °C). The coolest was 06001404600 (31.6 °C).</li><li>Every 10 percentage points of additional canopy were associated with a -2.04 °C difference in fitted surface temperature (R² = 0.51, Spearman ρ = -0.54).</li><li>40 tracts were above the tract median of 39.4 °C and below the tract median of 5.0% canopy.</li><li>At 80% coverage, the slope was -2.04 °C per 10 percentage points of canopy across 116 tracts.</li></ul>
+<h2>Interactive map</h2>
+<p>Orange marks warmer tracts with lower canopy. Use the layer controls to view temperature or canopy separately. Gray marks insufficient data.</p>
+<iframe title="Oakland census tract map" src="map.html"></iframe>
+<h2>Canopy and temperature by tract</h2>
+<img src="canopy_temperature.png" alt="Scatterplot of mean tract tree canopy cover and surface temperature with a fitted regression line">
+<p>The model describes an association between canopy and daytime land surface temperature. Pavement, elevation and proximity to the bay may also help explain the pattern.</p>
+<p><a href="tract_results.csv">Download tract results</a></p>
+<p>Sources · <a href="https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2">USGS Landsat 8</a> · <a href="https://data.fs.usda.gov/geodata/rastergateway/treecanopycover/">USDA Forest Service NLCD tree canopy</a> · <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html">2020 Census TIGER/Line</a></p>
+</main></html>
