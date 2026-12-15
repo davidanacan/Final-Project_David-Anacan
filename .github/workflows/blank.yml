@@ -2,9 +2,6 @@ name: Notebook Check
 
 on:
   push:
-  pull_request:
- on:
-  push:
     paths:
       - 'Oakland_Heat_and_Tree_Canopy.ipynb'
       - 'requirements.txt'
@@ -27,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
       - name: Install notebook dependencies
         run: python -m pip install -r requirements.txt nbconvert ipykernel
       - name: Run the Oakland notebook
