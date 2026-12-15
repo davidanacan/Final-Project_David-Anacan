@@ -3,6 +3,17 @@ name: Notebook Check
 on:
   push:
   pull_request:
+ on:
+  push:
+    paths:
+      - 'Oakland_Heat_and_Tree_Canopy.ipynb'
+      - 'requirements.txt'
+      - '.github/workflows/blank.yml'
+  pull_request:
+    paths:
+      - 'Oakland_Heat_and_Tree_Canopy.ipynb'
+      - 'requirements.txt'
+      - '.github/workflows/blank.yml'
   workflow_dispatch:
 
 permissions:
