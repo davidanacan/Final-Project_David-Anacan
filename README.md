@@ -3,7 +3,7 @@
 **Author** David Anacan  
 **Course** ESPM 157, UC Berkeley
 
-<!-- Add the notebook-check badge here once you have the GitHub Actions workflow URL. -->
+[![Notebook Check](https://github.com/davidanacan/FInal-Project_David-Anacan/actions/workflows/blank.yml/badge.svg)](https://github.com/davidanacan/FInal-Project_David-Anacan/actions/workflows/blank.yml)
 
 ## Research question
 
